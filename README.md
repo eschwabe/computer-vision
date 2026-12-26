@@ -1,5 +1,23 @@
-CSE P 576 Computer Vision - Projects
-====================================
+# Computer Vision projects
+
+Four C++/Qt projects from CSE P 576, a graduate computer vision course at the University of Washington. Written in 2011 and kept for reference.
+
+| Folder | Project | Main file |
+| --- | --- | --- |
+| `hw1/` | Image filtering: Gaussian, bilateral, Sobel, sharpening, rotation | `Project1.cpp` |
+| `hw2/` | Panorama stitching: Harris corners, RANSAC, homographies, blending | `Project2.cpp` |
+| `hw3/` | Stereo matching: SSD, SAD, NCC, segmentation, disparity maps | `Project3.cpp` |
+| `hw4/` | Face detection: AdaBoost with box features on integral images | `Project4.cpp` |
+
+Each folder has the source in `src/`. The first three also have sample images in `data/`. The other files in `src/` are the course's user interface code, with small changes.
+
+## Build
+
+The projects were built with Visual Studio 2010 and Qt 4 on Windows 7. Each also has a Qt project file (`.pro`). They have not been built with current tools, and there are no tests or CI.
+
+## License
+
+There is no license, because the repository includes course code and images.
 
 HW 1
 ====
